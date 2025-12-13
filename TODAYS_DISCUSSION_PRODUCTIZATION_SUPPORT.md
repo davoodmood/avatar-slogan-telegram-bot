@@ -139,3 +139,12 @@ Tiers:
 - `pro`
 - `enterprise`
 
+---
+
+## 7) n8n setup + starter workflows
+
+See `N8N_SETUP_INTEGRATION_GUIDE.md` for:
+- webhook ingress + secret validation
+- event routing patterns
+- 5 starter workflow blueprints (router/ledger, provisioning, rights verification, pack change handler, support triage)
+
